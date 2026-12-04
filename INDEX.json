@@ -1,0 +1,191 @@
+[
+ {
+  "bundle": "lve9-compounding-process-2026-12-01",
+  "seal": "OMEGA-000001537",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T14:56:14Z",
+  "sealed_merkle_root": "28cab7695d4760175fcb6c344d8eee9140301aa539b9b5183e623dca22228072",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "lve8-grammar-level-e-2026-12-01",
+  "seal": "OMEGA-000001511",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T03:39:00Z",
+  "sealed_merkle_root": "3885a3daf6e12985b081be889f954f3cf1d6579497d7fb9f6a160edb64e10c1f",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ },
+ {
+  "bundle": "lve7-nonfixed-level-e-2026-12-01",
+  "seal": "OMEGA-000001507",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T03:07:28Z",
+  "sealed_merkle_root": "c2d7cb65d005f7b13825301c29f5d676969c95776f0777b3216f6ecf0de5058a",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ },
+ {
+  "bundle": "lve12-frontier-acquisition-2026-12-01",
+  "seal": "OMEGA-000001571",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T16:13:55Z",
+  "sealed_merkle_root": "059a0ac04b80a3fe57f8af5cbdfd52ebc587f18e9906554de0134e31d64069a3",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "lve11-operator-supply-2026-12-01",
+  "seal": "OMEGA-000001552",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T15:55:08Z",
+  "sealed_merkle_root": "d8c5c5ed8485594351dc98a71faf6e2c667e5ea1d40f942f71f652d0cafb4e8b",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "lve10-gate-calibration-2026-12-01",
+  "seal": "OMEGA-000001545",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T15:27:23Z",
+  "sealed_merkle_root": "641e3b67cca4c6b69837533803d6f35e73aea4fafe5da31395448f30dc4b43c2",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "levx-powered-level-e-2026-12-01",
+  "seal": "OMEGA-000001538",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T14:56:59Z",
+  "sealed_merkle_root": "30cb02000110ce25e5c063f0d743c58aeb737388782a849a572ce3ec95cf269d",
+  "root_matches": true,
+  "study_verdict": "LEVEL_E_NOT_SUPPORTED_AT_MATERIALITY"
+ },
+ {
+  "bundle": "level-e6-evidence-curve-2026-12-01",
+  "seal": "OMEGA-000001509",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T03:23:54Z",
+  "sealed_merkle_root": "f2ea53c755267f60fac4f401cd1dfe77b9a98b035ac1d20d09578e88d84dcc80",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "level-e4-heterogeneous-2026-12-01",
+  "seal": "OMEGA-000001496",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T02:47:09Z",
+  "sealed_merkle_root": "8ba005e90ecbd8e6e0c962c679ede653c60f015b8272fe113deb60435bb7d39c",
+  "root_matches": true,
+  "study_verdict": "LEVEL_E_NOT_SUPPORTED"
+ },
+ {
+  "bundle": "level-e3-meta-improvement-2026-12-01",
+  "seal": "OMEGA-000001487",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T02:09:48Z",
+  "sealed_merkle_root": "335a2beefdd79610263f30f0f1e47a2d5cc373b1c3fa932449ee5f9e394c3505",
+  "root_matches": true,
+  "study_verdict": "LEVEL_E_NOT_SUPPORTED"
+ },
+ {
+  "bundle": "level-e1-improver-fixed-point-2026-12-01",
+  "seal": "OMEGA-000001444",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T01:53:44Z",
+  "sealed_merkle_root": "131c097af87e9e322eebfc0f62bd2af4b86085cf40794f45c653c6c17441913e",
+  "root_matches": true,
+  "study_verdict": "LEVEL_E_NOT_PROVEN"
+ },
+ {
+  "bundle": "level-e-supreme-6g-v2-exp-space-2026-12-01",
+  "seal": "OMEGA-000001579",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T17:18:15Z",
+  "sealed_merkle_root": "db89cb25a2179814a29d8c95783469da3651a90c33995ad4da44de52b66d2646",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ },
+ {
+  "bundle": "level-e-supreme-6g-12lin-2026-12-01",
+  "seal": "OMEGA-000001550",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T15:54:07Z",
+  "sealed_merkle_root": "eef34341022e4c6ba61ad38fda34616b006040be8a10cc8927a0c479074a344a",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ },
+ {
+  "bundle": "level-e-reviewer-packet-2026-12-01",
+  "seal": "OMEGA-000001563",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T16:03:48Z",
+  "sealed_merkle_root": "abf72be08a3dcff754b671c62e089d44da925742206153ef32a7babafd3a8af8",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "level-e-omega-recursive-research-2026-12-01",
+  "seal": "OMEGA-000001564",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T16:04:53Z",
+  "sealed_merkle_root": "bc20935c547503e799b9d4067add9882ddb9fc3d6ecbc4895e3fa5b6e3835daf",
+  "root_matches": true,
+  "study_verdict": "LEVEL_E_NOT_ESTABLISHED"
+ },
+ {
+  "bundle": "level-e-omega-2-multigen-2026-12-01",
+  "seal": "OMEGA-000001565",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T16:06:09Z",
+  "sealed_merkle_root": "4c5bc2c5119f61775a49bd0f39c389c908735e1af1278ec331a172121d81ae6e",
+  "root_matches": true,
+  "study_verdict": "LEVEL_E_NOT_ESTABLISHED"
+ },
+ {
+  "bundle": "leve9-research-system-2026-12-01",
+  "seal": "OMEGA-000001525",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T11:03:12Z",
+  "sealed_merkle_root": "43986fb734cf718a225f8b1c5086ba00e37635e355cfe87aff6171a9212c2fbf",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ },
+ {
+  "bundle": "leve2-six-generations-2026-12-01",
+  "seal": "OMEGA-000001508",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T03:12:12Z",
+  "sealed_merkle_root": "b757c0858b7bd54b9f728fdb53f04f087be8f20d808ae980eca828b2264905c0",
+  "root_matches": true,
+  "study_verdict": "SELF_REWRITING_OPERATOR_NOT_SUPPORTED"
+ },
+ {
+  "bundle": "leve-evaluation-repair-compounding-2026-12-01",
+  "seal": "OMEGA-000001484",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T02:01:53Z",
+  "sealed_merkle_root": "25f66a9598743dd393fd17d88eeb7b2c182dd6bf60a23d87b14c8259b8936f69",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "lev2-improver-improvement-2026-11-30",
+  "seal": "OMEGA-000000993",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T07:47:37Z",
+  "sealed_merkle_root": "71c21bc7057a44a3f59afd5cd81044b520ee9bb8a4f62e08051d73d4245f0572",
+  "root_matches": true,
+  "study_verdict": "IMPROVER_NOT_IMPROVED"
+ },
+ {
+  "bundle": "lev1-level-e-2026-11-29",
+  "seal": "OMEGA-000000973",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T22:59:46Z",
+  "sealed_merkle_root": "c1d21feb9d3034ecb75208ff3fdf31d92bafd7fd1b2d441cabf1d529791b63a4",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]
