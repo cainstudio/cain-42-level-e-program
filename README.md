@@ -21,12 +21,7 @@ v/bin/python verify_all.py               # quick: integrity checks; a skipped ve
 
 For each bundle, `verify_all.py` checks the OMEGA seal's Ed25519 signature, recomputes the Merkle root inside that seal, hashes every file, compares all names and bytes with a signed content ledger, and runs the bundle's own verifier on a clean copy. Exit code 0 means every bundle passed; 1 means a check failed; 2 means something was not checked.
 
-**Our own full run: 19 of 21 PASS, 0 FAIL, 2 PARTIAL, 0 UNSUPPORTED, 0 BLOCKED** (`REFERENCE_RESULTS.json`).
-
-| Not a PASS | State | Why |
-|---|---|---|
-| `leve9-research-system-2026-12-01` | PARTIAL | weak_root_covers_first_file_only |
-| `levx-powered-level-e-2026-12-01` | PARTIAL | weak_root_covers_first_file_only |
+**Our own full run: 21 of 21 PASS, 0 FAIL, 0 PARTIAL, 0 UNSUPPORTED, 0 BLOCKED** (`REFERENCE_RESULTS.json`).
 
 PASS means the published records are intact and internally consistent. It does not re-run the experiments and is not a third-party review: the seals, ledger, verifiers and this script all come from CAIN-42.
 

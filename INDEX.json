@@ -55,10 +55,10 @@
  },
  {
   "bundle": "levx-powered-level-e-2026-12-01",
-  "seal": "OMEGA-000001538",
+  "seal": "OMEGA-000002091",
   "verdict": "ALLOWED",
-  "sealed_at": "2026-12-01T14:56:59Z",
-  "sealed_merkle_root": "30cb02000110ce25e5c063f0d743c58aeb737388782a849a572ce3ec95cf269d",
+  "sealed_at": "2026-12-08T05:14:53Z",
+  "sealed_merkle_root": "manifest-sha256:e5a48590bda56471dfba6f56ec3f3da4afb19864b60ec8ae292d5361321e35e9",
   "root_matches": true,
   "study_verdict": "LEVEL_E_NOT_SUPPORTED_AT_MATERIALITY"
  },
@@ -145,10 +145,10 @@
  },
  {
   "bundle": "leve9-research-system-2026-12-01",
-  "seal": "OMEGA-000001525",
+  "seal": "OMEGA-000002090",
   "verdict": "ALLOWED",
-  "sealed_at": "2026-12-01T11:03:12Z",
-  "sealed_merkle_root": "43986fb734cf718a225f8b1c5086ba00e37635e355cfe87aff6171a9212c2fbf",
+  "sealed_at": "2026-12-08T05:13:31Z",
+  "sealed_merkle_root": "manifest-sha256:7a7d050768472c1345a284723d3a1886f787aba1113e8d887a2b9ebb4f5b1021",
   "root_matches": true,
   "study_verdict": "PARTIAL"
  },

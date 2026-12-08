@@ -78,16 +78,17 @@
    "bundle": "https://clawx.click/evidence/lve10-gate-calibration-2026-12-01/"
   },
   "levx-powered-level-e-2026-12-01": {
-   "seal_label": "OMEGA-000001538",
-   "seal_number": 1538,
+   "seal_label": "OMEGA-000002091",
+   "seal_number": 2091,
    "verdict": "ALLOWED",
    "authorizes": true,
-   "merkle_root": "30cb02000110ce25e5c063f0d743c58aeb737388782a849a572ce3ec95cf269d",
+   "merkle_root": "manifest-sha256:e5a48590bda56471dfba6f56ec3f3da4afb19864b60ec8ae292d5361321e35e9",
    "verifier": "verify_levx_offline.py: exit 0 \u00b7 }",
    "ip_flagged": 0,
-   "decision_id": "fd_f0422bc7e585474ea768c1ec",
-   "sealed_at": "2026-12-01T14:56:59Z",
-   "bundle": "https://clawx.click/evidence/levx-powered-level-e-2026-12-01/"
+   "decision_id": "fd_e12bdfa4a8ae49f4aa321763",
+   "sealed_at": "2026-12-08T05:14:53Z",
+   "bundle": "https://clawx.click/evidence/levx-powered-level-e-2026-12-01/",
+   "supersedes": "OMEGA-000001538"
   },
   "level-e6-evidence-curve-2026-12-01": {
    "authorizes": true,
@@ -201,16 +202,17 @@
    "restored_from_signed_seal": true
   },
   "leve9-research-system-2026-12-01": {
-   "seal_label": "OMEGA-000001525",
-   "seal_number": 1525,
+   "seal_label": "OMEGA-000002090",
+   "seal_number": 2090,
    "verdict": "ALLOWED",
    "authorizes": true,
-   "merkle_root": "43986fb734cf718a225f8b1c5086ba00e37635e355cfe87aff6171a9212c2fbf",
+   "merkle_root": "manifest-sha256:7a7d050768472c1345a284723d3a1886f787aba1113e8d887a2b9ebb4f5b1021",
    "verifier": "verify_leve9_offline.py: exit 0 \u00b7 29/29 checks passed",
    "ip_flagged": 0,
-   "decision_id": "fd_87fccaa6780b4bd6bda2ce88",
-   "sealed_at": "2026-12-01T11:03:12Z",
-   "bundle": "https://clawx.click/evidence/leve9-research-system-2026-12-01/"
+   "decision_id": "fd_4ad7a6518f8442d2bd542d44",
+   "sealed_at": "2026-12-08T05:13:31Z",
+   "bundle": "https://clawx.click/evidence/leve9-research-system-2026-12-01/",
+   "supersedes": "OMEGA-000001525"
   },
   "leve2-six-generations-2026-12-01": {
    "authorizes": true,
